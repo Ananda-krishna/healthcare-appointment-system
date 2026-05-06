@@ -1,0 +1,5 @@
+node_modules/
+healthcare.db
+healthcare.db-shm
+healthcare.db-wal
+.env

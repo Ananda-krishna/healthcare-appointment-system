@@ -1,0 +1,17 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 24,
+  "workbench.colorTheme": "Dark Modern",
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "emmet.includeLanguages": { "javascript": "javascriptreact" },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, .npmrc, nodemon.json",
+    "*.js": "${capture}.js.map"
+  }
+}
